@@ -14,16 +14,10 @@ Juego de charadas con rondas cronometradas, poderes y reglas configurables. Lo d
 
 ### Delfos + MercApp · Ecosistema financiero local
 
-Diseñé **Delfos** para usarlo en tu propio equipo: reúne gastos, ingresos e inversiones, con datos guardados localmente y la IA como ayuda opcional. **MercApp** es su app de compras, hecha con Expo: sirve para armar la lista del mercado, dictar productos y llevar el total. Las dos forman parte del mismo ecosistema, desde planear qué vas a comprar hasta entender cómo gastas.
+Dos apps que se complementan, con tus datos guardados en tu equipo:
 
-En Delfos, la IA ayuda a interpretar texto, voz e imágenes; **tú revisas lo que propone antes de guardarlo**.
-
-```mermaid
-flowchart LR
-    E["Ecosistema local"] --- M["MercApp · Lista y total de compras"]
-    E --- D["Delfos · Gastos, ingresos e inversiones"]
-    D --- R["IA opcional · Revisión antes de guardar"]
-```
+- **Delfos** · Registra gastos, ingresos e inversiones. La IA es opcional: interpreta texto, voz e imágenes y tú revisas lo que propone antes de guardarlo.
+- **MercApp** · Organiza el mercado desde el móvil: arma la lista, dicta productos y lleva el total de la compra.
 
 ### [Amigo Gigante Web](https://github.com/Espacio-del-Habitante/Amigo-Gigante-Web) · Arquitectura web
 
